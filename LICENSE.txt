@@ -1,0 +1,62 @@
+License 
+
+Copyright (c) 2025 [Since this study is in the peer-review process of an academic article, the authors have been temporarily anonymized.]
+
+This code repository is made available to the public for academic and non-commercial use under the following license terms. It is intended to support transparency, reproducibility, and scholarly advancement by allowing researchers to access, inspect, and extend the code used in the associated manuscript submitted to Applied Sciences (MDPI).
+
+1. License Grant
+The authors hereby grant a non-exclusive, royalty-free, worldwide license to use, reproduce, adapt, and distribute the code contained in this repository, subject to the following conditions.
+
+2. Permitted Use
+This code may be used for academic research, teaching, and non-commercial applications.
+
+Redistribution and modifications are permitted provided that proper attribution is given.
+
+The code must not be used for commercial purposes without the express written consent of the authors.
+
+3. Disclaimer of Warranty
+The code is provided “as is”, without warranty of any kind, express or implied. The authors make no representations or warranties as to the performance, functionality, or accuracy of the software for any particular purpose.
+
+4. Attribution Requirements
+Any publication, report, thesis, or derivative work that uses or builds upon this code must cite the original article and acknowledge the corresponding algorithmic sources listed below.
+
+Primary Citation:
+[the authors have been temporarily anonymized](2025). Optimizing Vehicle Placement in Residual Spaces of Unmarked Parking Areas: A Comparative Study of Heuristic Methods. Applied Sciences (under review).
+
+
+5. Redistribution and Derivative Works
+Redistributed or modified versions of the code must retain this license text and include a clear statement describing any changes made. If derivative work is published, authors must clearly distinguish between original and modified components.
+
+6. Ethical Use
+The code shall not be used in applications that promote surveillance, discrimination, or unethical use of public resources.
+
+7. References for Applied Methods and Intellectual Rights of Original Developers
+The heuristic optimization algorithms employed in this study were originally developed by independent researchers and are thoroughly described in their respective foundational publications. While the present implementation utilizes these algorithms for comparative and applied analysis, the intellectual property and scientific authorship of the underlying methods remain with their original developers.
+
+Users of this code are required to acknowledge the creators of each method and to respect the conceptual and structural integrity of their work as presented in the original academic sources. The algorithms and their corresponding references are listed below:
+
+Artificial Bee Colony (ABC)
+Karaboga, D. (2005). An Idea Based on Honey Bee Swarm for Numerical Optimization. Technical Report TR06, Erciyes University.
+
+Karaboga, D., & Basturk, B. (2007). A powerful and efficient algorithm for numerical function optimization: Artificial bee colony (ABC) algorithm. Journal of Global Optimization, 39, 459–471.
+
+Particle Swarm Optimization (PSO)
+Kennedy, J., & Eberhart, R. (1995). Particle Swarm Optimization. Proceedings of ICNN'95 – International Conference on Neural Networks, 1942–1948.
+
+Phasor Particle Swarm Optimization (PPSO)
+Ghasemi, M., Akbari, E., Rahimnejad, A., Razavi, S.E., Ghavidel, S., & Li, L. (2019). Phasor particle swarm optimization: a simple and efficient variant of PSO. Soft Computing, 23, 9701–9718. https://doi.org/10.1007/s00500-018-3536-8
+
+Grey Wolf Optimizer (GWO)
+Mirjalili, S., Mirjalili, S.M., & Lewis, A. (2014). Grey wolf optimizer. Advances in Engineering Software, 69, 46–61.
+
+Faris, H., Aljarah, I., Al-Betar, M.A., & Mirjalili, S. (2018). Grey wolf optimizer: a review of recent variants and applications. Neural Computing and Applications, 30, 413–435.
+
+Multi-Population Based Differential Evolution (MDE)
+Karkýnlý, A.E. (2023). Detection of object boundary from point cloud by using multi-population based differential evolution algorithm. Neural Computing and Applications, 35, 5193–5206.
+
+Colony-Based Search Algorithm (CSA)
+Civicioglu, P., & Besdok, E. (2024). Colony-based search algorithm for numerical optimization. Applied Soft Computing, 151, 111162.
+
+8. Contact and Updates
+For further information or to report issues, users are encouraged to contact the corresponding author. Updates and improvements will be shared through the official repository or accompanying data repository upon final acceptance.
+
