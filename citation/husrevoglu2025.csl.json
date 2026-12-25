@@ -1,0 +1,40 @@
+[
+  {
+    "id": "Husrevoglu2025VehiclePlacement",
+    "type": "article-journal",
+    "title": "Optimizing Vehicle Placement in the Residual Spaces of Unmarked Parking Areas: A Comparative Study of Heuristic Methods",
+    "container-title": "Applied Sciences",
+    "container-title-short": "Appl. Sci.",
+    "volume": "15",
+    "issue": "12",
+    "page": "6416",
+    "publisher": "MDPI",
+    "ISSN": "2076-3417",
+    "DOI": "10.3390/app15126416",
+    "URL": "https://doi.org/10.3390/app15126416",
+    "language": "en",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          6,
+          6
+        ]
+      ]
+    },
+    "author": [
+      {
+        "family": "Hüsrevoğlu",
+        "given": "Mustafa"
+      },
+      {
+        "family": "Janowski",
+        "given": "Artur"
+      },
+      {
+        "family": "Karkınlı",
+        "given": "Ahmet Emin"
+      }
+    ]
+  }
+]

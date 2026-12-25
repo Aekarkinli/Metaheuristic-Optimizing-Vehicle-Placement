@@ -1,0 +1,28 @@
+TY  - JOUR
+AU  - Hüsrevoğlu, Mustafa
+AU  - Janowski, Artur
+AU  - Karkınlı, Ahmet Emin
+TI  - Optimizing Vehicle Placement in the Residual Spaces of Unmarked Parking Areas: A Comparative Study of Heuristic Methods
+T2  - Applied Sciences
+J2  - Appl. Sci.
+PY  - 2025
+DA  - 2025/06/06
+VL  - 15
+IS  - 12
+SP  - 6416
+SN  - 2076-3417
+PB  - MDPI
+DO  - 10.3390/app15126416
+UR  - https://doi.org/10.3390/app15126416
+AB  - Optimizing vehicle placement in unmarked parking areas is essential for maximizing space efficiency, particularly in irregular and high-demand urban environments. This study investigates the optimal allocation of additional vehicles in spaces left unoccupied around parked cars by comparing seven heuristic optimization algorithms: Particle Swarm Optimization, Artificial Bee Colony, Gray Wolf Optimizer, Harris Hawks Optimizer, Phasor Particle Swarm Optimization, Multi-Population Based Differential Evolution, and the Colony-Based Search Algorithm. The experiments were conducted in two different parking areas, one designed for parallel parking and the other for perpendicular parking, under three scenarios allowing different levels of cars’ rotational flexibility. The results indicate that MDE consistently outperforms other methods in both speed and robustness, achieving the highest vehicle capacity. These findings provide a foundation for smart parking systems, enabling real-time optimization, reduced congestion, and improved urban mobility.
+KW  - unmarked parking
+KW  - heuristic optimization
+KW  - swarm intelligence
+KW  - vehicle placement
+KW  - particle swarm optimization
+KW  - artificial bee colony
+KW  - colony-based search algorithm
+KW  - multi-population based differential evolution
+KW  - gray wolf optimizer
+KW  - smart parking
+ER  - 
