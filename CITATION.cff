@@ -1,0 +1,60 @@
+cff-version: 1.2.0
+message: "If you use this code, data or results, please cite the article below."
+type: software
+title: "Metaheuristic Optimization of Vehicle Placement in Unmarked Parking Areas"
+abstract: "Code and data comparing seven metaheuristic algorithms (ABC, CSA, GWO, HHO, MDE, PSO, PPSO) for placing additional vehicles in the residual spaces of unmarked parking areas."
+authors:
+  - family-names: "Hüsrevoğlu"
+    given-names: "Mustafa"
+    orcid: "https://orcid.org/0000-0003-1324-9617"
+    affiliation: "Niğde Ömer Halisdemir University"
+  - family-names: "Janowski"
+    given-names: "Artur"
+    orcid: "https://orcid.org/0000-0002-5535-408X"
+    affiliation: "University of Warmia and Mazury in Olsztyn"
+  - family-names: "Karkınlı"
+    given-names: "Ahmet Emin"
+    orcid: "https://orcid.org/0000-0001-7216-6251"
+    affiliation: "Niğde Ömer Halisdemir University"
+repository-code: "https://github.com/Aekarkinli/Metaheuristic-Optimizing-Vehicle-Placement"
+license-url: "https://github.com/Aekarkinli/Metaheuristic-Optimizing-Vehicle-Placement/blob/main/LICENSE.txt"
+keywords:
+  - "unmarked parking"
+  - "heuristic optimization"
+  - "swarm intelligence"
+  - "vehicle placement"
+  - "particle swarm optimization"
+  - "artificial bee colony"
+  - "colony-based search algorithm"
+  - "multi-population based differential evolution"
+  - "gray wolf optimizer"
+  - "smart parking"
+preferred-citation:
+  type: article
+  title: "Optimizing Vehicle Placement in the Residual Spaces of Unmarked Parking Areas: A Comparative Study of Heuristic Methods"
+  authors:
+    - family-names: "Hüsrevoğlu"
+      given-names: "Mustafa"
+      orcid: "https://orcid.org/0000-0003-1324-9617"
+      affiliation: "Niğde Ömer Halisdemir University"
+    - family-names: "Janowski"
+      given-names: "Artur"
+      orcid: "https://orcid.org/0000-0002-5535-408X"
+      affiliation: "University of Warmia and Mazury in Olsztyn"
+    - family-names: "Karkınlı"
+      given-names: "Ahmet Emin"
+      orcid: "https://orcid.org/0000-0001-7216-6251"
+      affiliation: "Niğde Ömer Halisdemir University"
+  journal: "Applied Sciences"
+  volume: 15
+  issue: "12"
+  start: "6416"
+  year: 2025
+  month: 6
+  date-published: "2025-06-06"
+  issn: "2076-3417"
+  doi: "10.3390/app15126416"
+  url: "https://doi.org/10.3390/app15126416"
+  publisher:
+    name: "MDPI"
+  license: CC-BY-4.0

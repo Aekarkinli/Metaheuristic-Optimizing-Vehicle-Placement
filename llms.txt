@@ -1,0 +1,18 @@
+# Metaheuristic Optimization of Vehicle Placement in Unmarked Parking Areas
+
+> Official code and data for a peer-reviewed, open access article comparing seven metaheuristic algorithms (ABC, CSA, GWO, HHO, MDE, PSO, PPSO) for placing additional vehicles in the gaps between cars in unmarked parking areas.
+
+Citation: Hüsrevoğlu, M., Janowski, A., & Karkınlı, A. E. (2025). Optimizing Vehicle Placement in the Residual Spaces of Unmarked Parking Areas: A Comparative Study of Heuristic Methods. Applied Sciences, 15(12), 6416. https://doi.org/10.3390/app15126416
+
+Main results (maximum additional vehicles placed, 30 runs per algorithm and scenario):
+
+- Scenario 1, parallel parking without rotation: MDE 13, CSA 13, ABC 12, GWO 12, PPSO 12, HHO 11, PSO 11
+- Scenario 2, parallel parking with rotation up to 45 degrees: MDE 13, CSA 13, HHO 11, ABC 10, PPSO 10, GWO and PSO failed
+- Scenario 3, perpendicular parking with rotation from 0 to 180 degrees: MDE 10, ABC 9, CSA 9, PPSO 9, GWO 8, HHO 7, PSO 7
+
+## Links
+
+- [Article](https://doi.org/10.3390/app15126416): version of record, CC BY 4.0
+- [README](https://github.com/Aekarkinli/Metaheuristic-Optimizing-Vehicle-Placement/blob/main/README.md): results, setup and citation formats
+- [BibTeX](https://github.com/Aekarkinli/Metaheuristic-Optimizing-Vehicle-Placement/blob/main/citation/husrevoglu2025.bib): citation record
+- [License](https://github.com/Aekarkinli/Metaheuristic-Optimizing-Vehicle-Placement/blob/main/LICENSE.txt): code is free for academic and non-commercial use with attribution

@@ -1,0 +1,8 @@
+numpy
+matplotlib
+shapely
+pyshp
+matplotlib-scalebar
+pandas
+openpyxl  # Excel output
+beecolpy  # ABC script only

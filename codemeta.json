@@ -1,0 +1,58 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "type": "SoftwareSourceCode",
+  "name": "Metaheuristic Optimization of Vehicle Placement in Unmarked Parking Areas",
+  "description": "Code and data comparing seven metaheuristic algorithms for placing additional vehicles in the residual spaces of unmarked parking areas.",
+  "codeRepository": "https://github.com/Aekarkinli/Metaheuristic-Optimizing-Vehicle-Placement",
+  "license": "https://github.com/Aekarkinli/Metaheuristic-Optimizing-Vehicle-Placement/blob/main/LICENSE.txt",
+  "programmingLanguage": "Python",
+  "keywords": [
+    "unmarked parking",
+    "heuristic optimization",
+    "swarm intelligence",
+    "vehicle placement",
+    "particle swarm optimization",
+    "artificial bee colony",
+    "colony-based search algorithm",
+    "multi-population based differential evolution",
+    "gray wolf optimizer",
+    "smart parking"
+  ],
+  "author": [
+    {
+      "id": "https://orcid.org/0000-0003-1324-9617",
+      "type": "Person",
+      "givenName": "Mustafa",
+      "familyName": "Hüsrevoğlu",
+      "affiliation": {
+        "type": "Organization",
+        "name": "Niğde Ömer Halisdemir University"
+      }
+    },
+    {
+      "id": "https://orcid.org/0000-0002-5535-408X",
+      "type": "Person",
+      "givenName": "Artur",
+      "familyName": "Janowski",
+      "affiliation": {
+        "type": "Organization",
+        "name": "University of Warmia and Mazury in Olsztyn"
+      }
+    },
+    {
+      "id": "https://orcid.org/0000-0001-7216-6251",
+      "type": "Person",
+      "givenName": "Ahmet Emin",
+      "familyName": "Karkınlı",
+      "affiliation": {
+        "type": "Organization",
+        "name": "Niğde Ömer Halisdemir University"
+      }
+    }
+  ],
+  "referencePublication": {
+    "type": "ScholarlyArticle",
+    "id": "https://doi.org/10.3390/app15126416",
+    "name": "Optimizing Vehicle Placement in the Residual Spaces of Unmarked Parking Areas: A Comparative Study of Heuristic Methods"
+  }
+}
